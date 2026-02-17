@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Генератор одноразового пароля</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="app">
+            <h2>Генератор одноразового пароля</h2>
+
+            <div class="controls">
+                <button id="btnCreate" type="button">Сгенерировать (createElement)</button>
+                <button id="btnHtml" type="button">Сгенерировать (HTML-строкой)</button>
+            </div>
+
+            <div class="panels">
+                <div class="panel">
+                    <h3>Способ 1: createElement + appendChild</h3>
+                    <div class="otp" id="otpCreate" aria-label="Одноразовый пароль (createElement)"></div>
+                </div>
+
+                <div class="panel">
+                    <h3>Способ 2: HTML-строкой</h3>
+                    <div class="otp" id="otpHtml" aria-label="Одноразовый пароль (HTML)"></div>
+                </div>
+            </div>
+
+            <p class="hint">Каждый клик генерирует новые цифры.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
